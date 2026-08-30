@@ -74,4 +74,5 @@ It achieved the **highest R² and lowest MAE and RMSE** among the three models.
 * Seaborn
 * Scikit-learn
 
-
+Ayush Raj Patel
+M.Tech – Industrial Engineering & Management IIT (ISM) Dhanbad
